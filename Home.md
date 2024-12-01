@@ -1,0 +1,3 @@
+Welcome to the strwbrry_jam_bot wiki!
+
+I have yet to update the wiki...
